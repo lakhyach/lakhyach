@@ -1,35 +1,37 @@
-# Hi, I'm Lakhyajit Changmai 👋
+# Lakhyajit Changmai
 
-Founder of **[ZANCTA](https://zancta.tech)** — privacy-first PDF & image tools that run entirely in the browser. I design and build full-stack web products and polished, performant front-end experiences, and I build in public.
+Founder of [ZANCTA](https://zancta.tech) and a full-stack developer building privacy-focused software and polished web experiences. I work across product design, front-end engineering, APIs, and data systems.
 
-- 🌐 Current focus: **ZANCTA** — local-first file tools (no uploads, everything processed client-side)
-- 🛠 Stack: TypeScript, React, Next.js, Vite, Tailwind CSS, Framer Motion, Three.js / React Three Fiber, Node.js, PostgreSQL, Prisma
-- 📍 Guwahati, India
+- **Focus:** browser-based document tools, full-stack product engineering, interactive web experiences
+- **Tools:** TypeScript, React, Next.js, Vite, Tailwind CSS, Node.js, Python/FastAPI, Go, PostgreSQL, Prisma, Three.js, React Three Fiber
+- **Based in:** Guwahati, India
 
-## Selected work
+## Selected projects
 
-Live projects I designed and built end to end. ZANCTA's source is not public yet; the four concepts below link to both the repo and a live demo.
+| Project | Overview | Demo | Source |
+|---|---|---|---|
+| **ZANCTA** | Privacy-focused PDF and image tools. Supported file workflows process locally in the browser; the source repository is private. | [zancta.tech](https://zancta.tech) | Private |
+| **Rellia** | Workflow-orchestration prototype with durable state, retries, compensation, and an operator view. The public booking and payment scenarios are simulations and do not move money. | [Live demo](https://rellia-workflow.vercel.app/) | [Repository](https://github.com/lakhyach/rellia) |
+| **Cadence Health** | Clinical-workflow coordination portfolio demo built with React, FastAPI, and PostgreSQL. It uses synthetic data only and is not a medical device or for real patient care. | [Live demo](https://cadence-health-orcin.vercel.app/) | [Repository](https://github.com/lakhyach/Cadence) |
+| **McLaren P1 — Real-Time 3D Experience** | Independent React Three Fiber/WebGL portfolio study with cinematic scroll storytelling and an interactive vehicle configurator. Not affiliated with McLaren Automotive. | [Live demo](https://mclaren-p1-experience.vercel.app/) | [Repository](https://github.com/lakhyach/McLaren-Landing-page) |
+| **Kyorva** | Financial-analytics product concept and responsive marketing site. It has no live analytics backend; the demo form stays in the browser. | [Live demo](https://kyorva.vercel.app/) | [Repository](https://github.com/lakhyach/Kyorva) |
+| **Dayvolta** | Residential solar and home-battery brand concept presented as a responsive marketing site. It is not a real company; displayed specs and metrics are illustrative. | [Live demo](https://dayvolta-solar.vercel.app/) | [Repository](https://github.com/lakhyach/Dayvolta) |
+| **Hearth & Form** | Interior-studio website concept with an interactive 3D apartment tour. It is a design and development project, not an operating studio. | [Live demo](https://hearth-and-form.vercel.app/) | [Repository](https://github.com/lakhyach/Hearth-Form) |
 
-| Project | What it is | Live |
-|---|---|---|
-| [**ZANCTA**](https://zancta.tech) | 17 PDF & image tools that run in the browser tab — merge, split, compress, convert, OCR, EXIF and metadata cleaning. No uploads; source not public yet. | [product](https://zancta.tech) |
-| [**Hearth & Form**](https://github.com/lakhyach/Hearth-Form) | Portfolio-ready one-page site for an interior-design studio, with an interactive 3D apartment walkthrough (React Three Fiber). | [demo](https://hearth-and-form.vercel.app) |
-| [**Veloce — McLaren P1**](https://github.com/lakhyach/McLaren-Landing-page) | Real-time 3D WebGL scroll experience with a live vehicle configurator (React Three Fiber, independent concept — not affiliated with McLaren). | [demo](https://veloce-gt01-concept.vercel.app) |
-| [**Dayvolta**](https://github.com/lakhyach/Dayvolta) | Single-page landing site for a concept residential solar & home-battery brand. | [demo](https://dayvolta-solar.vercel.app) |
-| [**Kyorva**](https://github.com/lakhyach/Kyorva) | Real-time financial-analytics concept site with a custom brand system and zero external requests. | [demo](https://kyorva.vercel.app) |
+## How I build
 
-## What I care about
+- **Privacy by design:** keep supported file processing on the user's device.
+- **Reliable systems:** make state transitions, retries, and failure behavior explicit.
+- **Product craft:** build responsive, accessible interfaces with purposeful motion.
+- **Honest demos:** label concepts and simulations clearly; avoid fabricated users, metrics, or outcomes.
 
-- **Privacy by architecture** — shipping tools where data never leaves the user's device.
-- **Performance & accessibility** — fast loads, responsive from small screens up, accessible interactions.
-- **Craft in the front end** — motion, typography, and 3D used deliberately, not decoratively.
+## Find me elsewhere
 
-## Elsewhere
-
-- Portfolio & product: [zancta.tech](https://zancta.tech)
+- Product: [zancta.tech](https://zancta.tech)
+- LinkedIn: [Lakhyajit Changmai](https://www.linkedin.com/in/lakhyajit-changmai-3a3b56169/)
 - X: [@lakhyajitch](https://x.com/lakhyajitch)
 - Peerlist: [lakhya](https://peerlist.io/lakhya)
-- Medium: [@lakhya911](https://medium.com/@lakhya911)
 - DEV: [lakhyajit](https://dev.to/lakhyajit)
+- Medium: [@lakhya911](https://medium.com/@lakhya911)
 - Product Hunt: [ZANCTA](https://www.producthunt.com/products/zancta)
-- SaaSHub: [ZANCTA.tech](https://www.saashub.com/zancta-tech)
+- SaaSHub: [ZANCTA](https://www.saashub.com/zancta-tech)
