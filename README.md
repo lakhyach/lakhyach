@@ -6,7 +6,7 @@
 
 [![ZANCTA](https://img.shields.io/badge/ZANCTA-zancta.tech-111827?style=for-the-badge)](https://zancta.tech)
 [![Bergscope](https://img.shields.io/badge/Bergscope-bergscope.com-0f766e?style=for-the-badge)](https://bergscope.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakhyajit-changmai-41a0b340b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lakhyajit-changmai-3a3b56169)
 [![Peerlist](https://img.shields.io/badge/Peerlist-Profile-00aa45?style=for-the-badge)](https://peerlist.io/lakhya)
 [![X](https://img.shields.io/badge/X-%40lakhyajitch-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/lakhyajitch)
 
@@ -67,4 +67,4 @@ TypeScript · React · Next.js · Vite · Tailwind CSS · Node.js · Python/Fast
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/lakhyajit-changmai-41a0b340b) · [Peerlist](https://peerlist.io/lakhya) · [X](https://x.com/lakhyajitch) · [DEV](https://dev.to/lakhyajit) · [Medium](https://medium.com/@lakhya911) · [Product Hunt](https://www.producthunt.com/products/zancta) · [SaaSHub](https://www.saashub.com/zancta-tech)
+[LinkedIn](https://www.linkedin.com/in/lakhyajit-changmai-3a3b56169) · [Peerlist](https://peerlist.io/lakhya) · [X](https://x.com/lakhyajitch) · [DEV](https://dev.to/lakhyajit) · [Medium](https://medium.com/@lakhya911) · [Product Hunt](https://www.producthunt.com/products/zancta) · [SaaSHub](https://www.saashub.com/zancta-tech)
